@@ -6,9 +6,9 @@ const Slide01Cover: React.FC<SlideProps> = () => {
   const members = [
     { name: 'Nguyễn Quốc Minh', mssv: '2403700068' },
     { name: 'Phan Hữu Bình Nguyên', mssv: '2403700211' },
-    { name: 'Võ Nguyễn Tấn Tài', mssv: '—' },
+    { name: 'Võ Nguyễn Tấn Tài', mssv: '2403700235' },
     { name: 'Lê Văn Long', mssv: '2403700247' },
-    { name: 'Trần Hùng Khang', mssv: '—' },
+    { name: 'Trần Hùng Khang', mssv: '2403700188' },
   ];
 
   return (
